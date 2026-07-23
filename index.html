@@ -5,24 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Rookspell — Chess, but every capture is a spell</title>
 <meta name="description" content="Rookspell is real chess with a deck of rule-breaking spells shuffled in. Every piece you capture earns a card that rewrites the rules mid-match. Play solo against a 400–2400 AI, local hot-seat, or online through Steam." />
-<meta name="theme-color" content="#0c0913" />
+<meta name="theme-color" content="#07060d" />
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
-<link rel="canonical" href="https://8bitblock.github.io/Rookspell/" />
 
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://8bitblock.github.io/Rookspell/" />
 <meta property="og:title" content="Rookspell — Chess, but every capture is a spell" />
 <meta property="og:description" content="Real chess with a deck of rule-breaking spells shuffled in. Capture a piece, draw a card, rewrite the rules." />
-<meta property="og:image" content="https://8bitblock.github.io/Rookspell/assets/img/og-image.svg" />
+<meta property="og:image" content="https://8bitblock.github.io/Rookspell/assets/img/keyart.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Rookspell — Chess, but every capture is a spell" />
 <meta name="twitter:description" content="Real chess with a deck of rule-breaking spells shuffled in. Capture a piece, draw a card, rewrite the rules." />
-<meta name="twitter:image" content="https://8bitblock.github.io/Rookspell/assets/img/og-image.svg" />
+<meta name="twitter:image" content="https://8bitblock.github.io/Rookspell/assets/img/keyart.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Jacquard+12&family=Pixelify+Sans:wght@400..700&family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/css/styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Jacquard+12&family=Pixelify+Sans:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/redesign.css" />
 
 <script type="application/ld+json">
 {
@@ -33,53 +31,50 @@
   "genre": ["Strategy", "Chess", "Card Game"],
   "gamePlatform": ["PC", "Windows", "macOS", "Linux"],
   "playMode": ["SinglePlayer", "MultiPlayer"],
-  "url": "https://8bitblock.github.io/Rookspell/",
   "sameAs": "https://store.steampowered.com/app/4886540/Rookspell/"
 }
 </script>
 </head>
 <body>
 
-<!-- Page chrome icons. The 41 spell-card icons live in assets/js/icons.js. -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
   <symbol id="u-steam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="15.2" cy="9" r="2.7"/><circle cx="9" cy="14.8" r="2"/><path d="M3.2 14 7 15.6"/></symbol>
   <symbol id="u-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
   <symbol id="u-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5v13"/><path d="M5.5 12h13"/></symbol>
-  <symbol id="u-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6h.01"/></symbol>
   <symbol id="u-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4.5h5.5V10"/><path d="M19.5 4.5 11 13"/><path d="M19 13.5v6H4.5V5h6"/></symbol>
   <symbol id="u-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.2A2 2 0 0 1 6 3.2h13V17H6a2 2 0 0 0-2 2Z"/><path d="M4 19a2 2 0 0 1 2-2h13"/><path d="M9 7.2h6"/></symbol>
-  <symbol id="u-heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5C4.5 14 2.6 10 4.8 7c2-2.7 5.8-2 7.2.8 1.4-2.8 5.2-3.5 7.2-.8 2.2 3 .3 7-7.2 13.5Z"/></symbol>
   <symbol id="u-pawn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6.4" r="2.7"/><path d="M9.6 9.2h4.8l-1 3.1c2 1.4 2.6 4 2.6 6.7H8c0-2.7.6-5.3 2.6-6.7Z"/><path d="M7 21h10"/></symbol>
   <symbol id="u-deck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="4" width="11" height="15" rx="2"/><path d="M5.2 7.5V18a2 2 0 0 0 2 2H15"/></symbol>
   <symbol id="u-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.8"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
   <symbol id="u-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19.5a6 6 0 0 1 12 0"/><path d="M16 5.6a3.2 3.2 0 0 1 0 6"/><path d="M17.5 14.2a6 6 0 0 1 3.5 5.3"/></symbol>
   <symbol id="u-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.2 9.5h17.6M3.2 14.5h17.6"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18Z"/></symbol>
-  <symbol id="u-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7.5"/><path d="M12 8.5V13l3 1.8"/><path d="M9 2.5h6"/><path d="M12 2.5V5"/></symbol>
-  <symbol id="u-slider" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h16"/><path d="M4 15.5h16"/><circle cx="9" cy="8.5" r="2.6" fill="#1a1428"/><circle cx="15" cy="15.5" r="2.6" fill="#1a1428"/></symbol>
-  <symbol id="u-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4"/><path d="M6 4.5h9l-2 3 2 3H6"/></symbol>
-  <symbol id="u-balance" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.5V19"/><path d="M7 19h10"/><path d="M4.5 8.5h15"/><path d="M4.5 8.5 2.2 13.5a2.6 2.6 0 0 0 4.6 0Z"/><path d="M19.5 8.5 17.2 13.5a2.6 2.6 0 0 0 4.6 0Z"/></symbol>
+  <symbol id="u-slider" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5h16"/><path d="M4 15.5h16"/><circle cx="9" cy="8.5" r="2.6" fill="#07060d"/><circle cx="15" cy="15.5" r="2.6" fill="#07060d"/></symbol>
   <symbol id="u-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.7 5.6L19.3 10.3l-5.6 1.7L12 17.6l-1.7-5.6-5.6-1.7 5.6-1.7Z" fill="currentColor" fill-opacity=".15"/></symbol>
   <symbol id="u-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 3.4a5.4 5.4 0 0 0-6.9 6.9l-5.3 5.3a2.2 2.2 0 0 0 3.1 3.1l5.3-5.3a5.4 5.4 0 0 0 6.9-6.9l-3 3-3-.9-.9-3Z"/></symbol>
   <symbol id="u-trophy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4h10v6a5 5 0 0 1-10 0Z"/><path d="M7 5.5H4.2v1.6a3.4 3.4 0 0 0 3 3.3M17 5.5h2.8v1.6a3.4 3.4 0 0 1-3 3.3"/><path d="M12 15v3.5M8.5 20.5h7"/></symbol>
-  <symbol id="u-gamepad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7.5" width="19" height="10" rx="4.4"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16.4" cy="11.6" r=".9" fill="currentColor"/><circle cx="18.6" cy="13.8" r=".9" fill="currentColor"/></symbol>
-  <symbol id="u-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12c2.5-4.5 5.7-6.5 9-6.5s6.5 2 9 6.5c-2.5 4.5-5.7 6.5-9 6.5S5.5 16.5 3 12Z"/><circle cx="12" cy="12" r="2.6"/></symbol>
+  <symbol id="u-github" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
 </defs></svg>
 
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<canvas id="embers" aria-hidden="true"></canvas>
+<div class="crt" aria-hidden="true"></div>
 
 <!-- ===================== NAV ===================== -->
 <header class="nav" id="nav">
   <div class="container nav__inner">
     <a class="brand" href="#top" aria-label="Rookspell home">
-      <img src="assets/img/favicon.svg" alt="" width="30" height="30" />
+      <img src="assets/img/favicon.svg" alt="" width="28" height="28" />
       <span>ROOK<b>SPELL</b></span>
     </a>
     <button class="nav__toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
     <nav class="nav__links" id="navLinks" aria-label="Primary">
-      <a href="#chess">Chess</a>
-      <a href="#turn">The turn</a>
-      <a href="#deck">The deck</a>
-      <a href="#play">Play</a>
+      <a href="#loop">The Loop</a>
+      <a href="#spellbook">Spellbook</a>
+      <a href="#modes">Modes</a>
+      <a href="#extras">Extras</a>
       <a href="#specs">Specs</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -93,86 +88,52 @@
 
 <!-- ===================== HERO ===================== -->
 <section class="hero" id="top">
-  <div class="motes" id="motes" aria-hidden="true"></div>
   <div class="container hero__grid">
     <div class="hero__copy">
       <a class="hero__badge" href="https://store.steampowered.com/app/4886540/Rookspell/" target="_blank" rel="noopener">
         <span class="dot"></span> In development · Wishlist on Steam
       </a>
-      <h1 class="hero__title">ROOKSPELL</h1>
+      <h1 class="hero__title"><span class="glow-text">ROOKSPELL</span></h1>
       <p class="hero__tagline">Chess, but every capture is a spell.</p>
-      <p class="hero__lead">Underneath is a complete, rules-accurate game of chess. On top is a deck of <b><span data-deck-count>41</span> spells</b> that break it — pawns that leap three squares, fog only you can see through, a piece pulled back from the dead. Take a piece, draw a card, change the rules.</p>
+      <p class="hero__lead">Underneath is a complete, rules-accurate game of chess. On top is a deck of <b>41 spells</b> that break it — pawns that leap three squares, fog only you can see through, a piece pulled back from the dead. Take a piece, draw a card, change the rules.</p>
       <div class="wrap-cta">
-        <a class="btn btn--primary btn--lg" href="https://store.steampowered.com/app/4886540/Rookspell/" target="_blank" rel="noopener">
+        <a class="btn btn--primary btn--lg magnetic" href="https://store.steampowered.com/app/4886540/Rookspell/" target="_blank" rel="noopener">
           <svg aria-hidden="true"><use href="#u-steam"/></svg> Wishlist on Steam
         </a>
-        <a class="btn btn--ghost btn--lg" href="#turn">
-          <svg aria-hidden="true"><use href="#u-sparkle"/></svg> See how a turn plays
+        <a class="btn btn--ghost btn--lg" href="#spellbook">
+          <svg aria-hidden="true"><use href="#u-sparkle"/></svg> Browse the spellbook
         </a>
       </div>
       <ul class="hero__facts">
         <li><svg aria-hidden="true"><use href="#u-pawn"/></svg> Full chess engine</li>
-        <li><svg aria-hidden="true"><use href="#u-deck"/></svg> <span data-deck-count>41</span> spells, 5 rarities</li>
+        <li><svg aria-hidden="true"><use href="#u-deck"/></svg> 41 spells, 5 rarities</li>
         <li><svg aria-hidden="true"><use href="#u-slider"/></svg> AI from 400 to 2400</li>
         <li><svg aria-hidden="true"><use href="#u-globe"/></svg> Online &amp; hot-seat</li>
       </ul>
     </div>
 
-    <div class="stage">
-      <div class="board-frame">
-        <div class="board" id="heroBoard" role="img" aria-label="A chessboard mid-game. A white pawn takes a black rook, and a spell card is drawn."></div>
-        <div class="board-caption">
-          <span class="live">Capture → Cast</span>
-          <span id="boardStatus">White to move</span>
-        </div>
-      </div>
-      <div class="draw-card spell" id="drawCard" aria-hidden="true"></div>
-    </div>
-  </div>
-</section>
-
-<!-- ===================== REAL CHESS ===================== -->
-<section class="section" id="chess">
-  <div class="container feature-split">
-    <div class="reveal">
-      <div class="board-frame" style="width:min(86vw,420px);margin-inline:auto">
-        <div class="board" id="chessBoard" role="img" aria-label="A chess position with the last move and two legal moves highlighted."></div>
-        <div class="board-caption">
-          <span><span class="kbd">e2→e4</span> last move</span>
-          <span>legal moves shown</span>
-        </div>
-      </div>
-    </div>
-    <div class="reveal d1">
-      <span class="eyebrow">The foundation</span>
-      <h2 class="section-title">Real chess,<br>all the way down</h2>
-      <p class="section-lead">The spells sit on top of a complete chess engine, not a simplified one. Ignore every card you draw and Rookspell is still a proper game of chess — which is exactly what makes breaking it feel like <em>getting away with something</em>.</p>
-      <div class="feat-list">
-        <div class="feat-item">
-          <span class="ico"><svg aria-hidden="true"><use href="#u-pawn"/></svg></span>
-          <div><h3>Every legal move</h3><p>Castling, en passant, and promotion — pick your piece when a pawn reaches the back rank.</p></div>
-        </div>
-        <div class="feat-item">
-          <span class="ico"><svg aria-hidden="true"><use href="#u-flag"/></svg></span>
-          <div><h3>Check, mate and stalemate</h3><p>Detected and enforced move by move, so an illegal move is never offered to you.</p></div>
-        </div>
-        <div class="feat-item">
-          <span class="ico"><svg aria-hidden="true"><use href="#u-balance"/></svg></span>
-          <div><h3>Proper draws</h3><p>The fifty-move rule, threefold repetition, and insufficient material are all handled.</p></div>
-        </div>
-        <div class="feat-item">
-          <span class="ico"><svg aria-hidden="true"><use href="#u-eye"/></svg></span>
-          <div><h3>You always know where you stand</h3><p>Legal-move highlighting, last-move markers, and a clean top-down board.</p></div>
-        </div>
+    <div class="hero__art reveal">
+      <div class="keyart-frame">
+        <img src="assets/img/keyart.png" alt="Pixel art key art: three glowing spell cards hovering over a stone pedestal" width="800" height="450" />
+        <div class="keyart-glow" aria-hidden="true"></div>
       </div>
     </div>
   </div>
+  <a class="scroll-hint" href="#loop" aria-label="Scroll to the next section">
+    <span class="scroll-hint__txt">Scroll</span>
+    <span class="scroll-hint__arrow" aria-hidden="true">▼</span>
+  </a>
 </section>
 
-<hr class="divider" />
+<!-- ===================== MARQUEE ===================== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>CAPTURE → DRAW → CAST →&nbsp;</span><span>CAPTURE → DRAW → CAST →&nbsp;</span><span>CAPTURE → DRAW → CAST →&nbsp;</span><span>CAPTURE → DRAW → CAST →&nbsp;</span><span>CAPTURE → DRAW → CAST →&nbsp;</span><span>CAPTURE → DRAW → CAST →&nbsp;</span>
+  </div>
+</div>
 
-<!-- ===================== THE TURN ===================== -->
-<section class="section" id="turn">
+<!-- ===================== THE LOOP ===================== -->
+<section class="section" id="loop">
   <div class="container">
     <div class="section-head center reveal">
       <span class="eyebrow">One turn, three beats</span>
@@ -181,17 +142,20 @@
     </div>
     <div class="loop">
       <div class="panel loop-step reveal d1">
-        <span class="beat">Beat 1 · Capture</span>
+        <span class="loop-step__num" aria-hidden="true">01</span>
+        <span class="beat beat--gold">Beat 1 · Capture</span>
         <h3>Take a piece</h3>
         <p>Win any enemy piece through ordinary chess. No card is needed to get started, and no card can be cast before you have earned one.</p>
       </div>
       <div class="panel loop-step reveal d2">
-        <span class="beat">Beat 2 · Draw</span>
+        <span class="loop-step__num" aria-hidden="true">02</span>
+        <span class="beat beat--purple">Beat 2 · Draw</span>
         <h3>A spell comes off the deck</h3>
         <p>The game rolls a rarity first, then a card inside it. Commons turn up half the time; a Legendary is a one-in-forty moment you will remember.</p>
       </div>
       <div class="panel loop-step reveal d3">
-        <span class="beat">Beat 3 · Cast</span>
+        <span class="loop-step__num" aria-hidden="true">03</span>
+        <span class="beat beat--green">Beat 3 · Cast</span>
         <h3>Spend it at the right moment</h3>
         <p>Hold the card as long as you like. Petrify the piece about to fork you, or bank it and let your opponent wonder what you are sitting on.</p>
       </div>
@@ -199,58 +163,87 @@
   </div>
 </section>
 
-<!-- ===================== THE DECK ===================== -->
-<section class="section section--tight" id="deck">
+<!-- ===================== THE SPELLBOOK ===================== -->
+<section class="section" id="spellbook">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">The deck</span>
-      <h2 class="section-title"><span data-deck-count>41</span> spells.<br>Every one bends the board.</h2>
-      <p class="section-lead">No filler and no stat boosts — each card changes what is legal. They span four families, from a quiet extra pawn step to rewriting which piece your opponent thinks is the king.</p>
+      <span class="eyebrow">The spellbook</span>
+      <h2 class="section-title"><span id="deckCount">41</span> spells.<br>Every one bends the board.</h2>
+      <p class="section-lead">No filler and no stat boosts — each card changes what is legal. Hover a card to feel it; filter by rarity to see how deep each tier runs.</p>
     </div>
 
-    <div class="feature-split feature-split--top" style="margin-bottom:clamp(2.4rem,5vw,3.6rem)">
-      <div class="panel panel--pad reveal">
-        <span class="eyebrow" style="margin-bottom:.4rem">What you'll actually draw</span>
-        <div class="ladder-toggle" id="ladderToggle" role="group" aria-label="Rules variant for draw odds">
-          <button type="button" data-mode="weight" aria-pressed="true">Standard</button>
-          <button type="button" data-mode="arcane" aria-pressed="false">Arcane</button>
-        </div>
-        <div class="ladder" id="ladder"></div>
-        <p class="note" id="ladderNote" style="margin-top:1.1rem">Standard weighting. A tier is rolled first, then a card inside it, so adding more Commons never makes Commons likelier.</p>
+    <div class="odds panel reveal" id="odds">
+      <div class="odds__head">
+        <h3>Standard draw odds</h3>
+        <p class="note">A rarity tier is rolled first, then a card inside it — so adding more Commons never makes Commons likelier.</p>
       </div>
-      <div class="reveal d1">
-        <h3 class="section-title section-title--sm">Rarity is a promise about power</h3>
-        <p class="section-lead">A Common nudges the board. A Legendary rewrites the match — <b>Time Stop</b> hands you two moves in a row, and <b>Resurrection</b> puts any captured piece back on your home rank.</p>
-        <p class="section-lead" style="margin-top:.9rem">Because the odds are weighted by tier, the wildest cards stay rare enough to feel like an event. If you want them more often, the <b>Arcane</b> variant flattens the curve for the whole match.</p>
-        <a class="btn btn--ghost" href="cards.html" style="margin-top:1.4rem">
-          <svg aria-hidden="true"><use href="#u-book"/></svg> Open the full spellbook
-        </a>
+      <div class="odds__bars" id="oddsBars"></div>
+    </div>
+
+    <div class="deck-bar reveal" id="deckFilters" role="group" aria-label="Filter spells by rarity">
+      <button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All <span class="count" id="chipAll">41</span></button>
+      <button type="button" class="chip" data-filter="common" aria-pressed="false">Common <span class="count" data-rarity-count="common"></span></button>
+      <button type="button" class="chip" data-filter="uncommon" aria-pressed="false">Uncommon <span class="count" data-rarity-count="uncommon"></span></button>
+      <button type="button" class="chip" data-filter="rare" aria-pressed="false">Rare <span class="count" data-rarity-count="rare"></span></button>
+      <button type="button" class="chip" data-filter="epic" aria-pressed="false">Epic <span class="count" data-rarity-count="epic"></span></button>
+      <button type="button" class="chip" data-filter="legendary" aria-pressed="false">Legendary <span class="count" data-rarity-count="legendary"></span></button>
+      <span class="deck-meter" id="deckMeter" role="status"></span>
+    </div>
+
+    <div class="deck-grid" id="deckGrid" role="list"></div>
+    <noscript>
+      <div class="noscript-deck">
+        <p>The interactive spellbook needs JavaScript. Here is the full deck:</p>
+        <ul>
+          <li><b>Double Step</b> (Common) — A pawn may advance two squares again, even after it has moved.</li>
+          <li><b>Time Bank</b> (Common) — Add 30 seconds to your clock in a 5-minute game; scales with the starting clock.</li>
+          <li><b>Pawn Rush</b> (Common) — A pawn on its home rank may advance three squares this turn.</li>
+          <li><b>Mulligan</b> (Common) — Discard the rest of your hand and draw a fresh card for each one.</li>
+          <li><b>Sidewind</b> (Common) — Choose a pawn. This turn it may move diagonally forward into an empty square.</li>
+          <li><b>Recastle</b> (Uncommon) — Restore your right to castle, even if the king has moved.</li>
+          <li><b>Veil</b> (Uncommon) — Hide your next move's origin and destination until after your opponent replies.</li>
+          <li><b>Royal Decree</b> (Uncommon) — Your king may step one extra square this turn (not into check).</li>
+          <li><b>Bulwark</b> (Uncommon) — A chosen pawn cannot be captured until your next turn.</li>
+          <li><b>Gambit</b> (Uncommon) — Sacrifice one of your pawns, then draw two cards.</li>
+          <li><b>Militia March</b> (Uncommon) — All of your pawns may advance two squares this turn.</li>
+          <li><b>Quarry Mark</b> (Uncommon) — Mark an enemy piece; capture it with your next move to draw one additional spell.</li>
+          <li><b>Transmutation</b> (Uncommon) — Discard another spell and draw one exactly one rarity higher.</li>
+          <li><b>Knight's Charge</b> (Rare) — Your next knight may make a second move this turn.</li>
+          <li><b>Sidestep</b> (Rare) — Swap the files of two of your own adjacent pieces.</li>
+          <li><b>Reinforcements</b> (Rare) — Draw two cards immediately, with no sacrifice required.</li>
+          <li><b>Fortify</b> (Rare) — Choose two pawns; neither can be captured until your next turn.</li>
+          <li><b>Feint</b> (Rare) — Hide your next move and show a plausible decoy move in its place.</li>
+          <li><b>Tempo</b> (Rare) — Gain 15 seconds and take 5 from your opponent; scales with the starting clock.</li>
+          <li><b>Castling Gate</b> (Rare) — Swap your king with either of your rooks, ignoring the usual castling rules.</li>
+          <li><b>Diagonal Dash</b> (Rare) — Your next bishop may leap over the first piece blocking its diagonal.</li>
+          <li><b>Conscript</b> (Rare) — Place a new pawn on any empty square of your second rank.</li>
+          <li><b>Knighthood</b> (Rare) — Dub one of your pawns on the opponent's half of the board: it becomes a knight.</li>
+          <li><b>Spyglass</b> (Rare) — Peek at every card in your opponent's hand.</li>
+          <li><b>Echo Sigil</b> (Rare) — Return your most recently played Common, Uncommon, or Rare spell to your hand.</li>
+          <li><b>Masquerade</b> (Rare) — A bishop or knight uses the other piece's movement for its next move.</li>
+          <li><b>Runic Mine</b> (Rare) — Mark an empty square; the first enemy piece to land there becomes petrified.</li>
+          <li><b>Royal Recall</b> (Rare) — Move one of your bishops, knights, or rooks beside your king.</li>
+          <li><b>Smoked Out</b> (Epic) — Cover a 3×3 area in fog for three half-moves. Only the caster can see inside.</li>
+          <li><b>Slime</b> (Epic) — Cover a plus-shaped patch that slows everything crossing it for three half-moves.</li>
+          <li><b>Field Mend</b> (Epic) — Return one captured bishop or knight to its vacant original starting square.</li>
+          <li><b>Tremor</b> (Epic) — Every piece on the outer ring is jolted one square toward the centre.</li>
+          <li><b>Firewall</b> (Epic) — Ignite one entire file; no piece may land there or pass through for four half-moves.</li>
+          <li><b>Petrify</b> (Epic) — Turn an enemy piece to stone: it cannot move until your next turn.</li>
+          <li><b>Arcane Draft</b> (Epic) — Choose any built-in spell you have discovered and add it to your hand.</li>
+          <li><b>Claim Jumper</b> (Epic) — The first capture reward your opponent earns goes to your hand instead.</li>
+          <li><b>Clockwork Square</b> (Epic) — Rotate the contents of a king-free 2×2 area clockwise.</li>
+          <li><b>Time Stop</b> (Legendary) — Take two moves in a row before your opponent may reply.</li>
+          <li><b>Resurrection</b> (Legendary) — Return any captured piece type to any empty square on your home rank.</li>
+          <li><b>Turncoat</b> (Legendary) — Place an enemy piece you captured onto your home rank, fighting for you.</li>
+          <li><b>Mistaken Identity</b> (Legendary) — Mark a piece as a false king for one round; it must escape check.</li>
+        </ul>
       </div>
-    </div>
-
-    <div class="codex-bar reveal" id="deckFilters">
-      <button type="button" class="chip" data-filter="all" aria-pressed="true">All <span class="count" data-deck-count>41</span></button>
-      <button type="button" class="chip" data-filter="tempo" aria-pressed="false">Tempo &amp; Movement</button>
-      <button type="button" class="chip" data-filter="defense" aria-pressed="false">Defence &amp; Recovery</button>
-      <button type="button" class="chip" data-filter="control" aria-pressed="false">Control &amp; Trickery</button>
-      <button type="button" class="chip" data-filter="hand" aria-pressed="false">Hand &amp; Economy</button>
-      <span class="codex-meter" id="deckMeter"></span>
-    </div>
-
-    <div class="deck-grid" id="deckPreview" role="list">
-      <noscript><p class="muted">The interactive deck needs JavaScript. Every card is also listed on the <a href="cards.html">spellbook page</a>.</p></noscript>
-    </div>
-
-    <div class="center" style="margin-top:1.6rem">
-      <button type="button" class="btn btn--ghost" id="deckMore" hidden></button>
-    </div>
+    </noscript>
   </div>
 </section>
 
-<hr class="divider" />
-
-<!-- ===================== PLAY YOUR WAY ===================== -->
-<section class="section" id="play">
+<!-- ===================== MODES ===================== -->
+<section class="section" id="modes">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Your table, your rules</span>
@@ -260,47 +253,31 @@
     <div class="grid cols-3" style="margin-bottom:clamp(2.4rem,5vw,3.6rem)">
       <div class="panel mode-card reveal">
         <span class="ico"><svg aria-hidden="true"><use href="#u-user"/></svg></span>
-        <span class="tag">Solo</span>
+        <span class="tag tag--gold">Solo</span>
         <h3>Against the AI</h3>
         <p>One slider sets the opponent from 400 to 2400. It searches on its own thread, so the board never locks up while it thinks — and you can queue a pre-move while it does.</p>
       </div>
       <div class="panel mode-card reveal d1">
         <span class="ico"><svg aria-hidden="true"><use href="#u-users"/></svg></span>
-        <span class="tag">Same screen</span>
+        <span class="tag tag--purple">Same screen</span>
         <h3>Local hot-seat</h3>
         <p>Pass and play against someone next to you, spells included. Each player's hand stays hidden until it is their turn.</p>
       </div>
       <div class="panel mode-card reveal d2">
         <span class="ico"><svg aria-hidden="true"><use href="#u-globe"/></svg></span>
-        <span class="tag">Online</span>
+        <span class="tag tag--green">Online</span>
         <h3>Steam multiplayer</h3>
         <p>Host a room and invite a friend through Steam, or browse open lobbies. The host picks the rules and the clock; everyone in the room sees the settings before the first move.</p>
       </div>
     </div>
 
-    <div class="feature-split" style="margin-bottom:clamp(2.4rem,5vw,3.6rem)">
-      <div class="panel panel--pad elo-card reveal">
-        <span class="eyebrow" style="justify-content:center">Single-player AI</span>
-        <div class="elo-num" id="eloNum">1200</div>
-        <div class="elo-tier" id="eloTier">Club player</div>
-        <p class="elo-desc" id="eloDesc">A steady opponent that punishes loose play. Solid footing for an improving player.</p>
-        <input class="slider" id="eloSlider" type="range" min="400" max="2400" step="100" value="1200" aria-label="AI strength in Elo" />
-        <div class="slider-scale"><span>400 · Learning</span><span>2400 · Sharp</span></div>
-      </div>
-      <div class="reveal d1">
-        <h3 class="section-title section-title--sm">One slider moves the whole opponent</h3>
-        <p class="section-lead">Strength scales how deep the engine searches, how long it ponders, and how often it deliberately slips. The same opponent can be a patient tutor or genuinely hard work.</p>
-        <div class="feat-list">
-          <div class="feat-item">
-            <span class="ico"><svg aria-hidden="true"><use href="#u-eye"/></svg></span>
-            <div><h4>It plays blind when you blind it</h4><p>Cast <b>Veil</b> and the AI plans from the position before your move. Cast <b>Smoked Out</b> and it genuinely cannot see inside the fog.</p></div>
-          </div>
-          <div class="feat-item">
-            <span class="ico"><svg aria-hidden="true"><use href="#u-clock"/></svg></span>
-            <div><h4>Clock optional</h4><p>Set the minutes per side or play untimed. Clock spells scale with the time control, so Time Bank matters in a five-minute game without breaking a ninety-minute one.</p></div>
-          </div>
-        </div>
-      </div>
+    <div class="panel panel--pad elo-card reveal" style="margin-bottom:clamp(2.4rem,5vw,3.6rem)">
+      <span class="eyebrow" style="justify-content:center">Single-player AI strength</span>
+      <div class="elo-num" id="eloNum">1200</div>
+      <div class="elo-tier" id="eloTier">Club player</div>
+      <p class="elo-desc" id="eloDesc">A steady opponent that punishes loose play. Solid footing for an improving player.</p>
+      <input class="slider" id="eloSlider" type="range" min="400" max="2400" step="100" value="1200" aria-label="AI strength in Elo" />
+      <div class="slider-scale"><span>400 · Learning</span><span>2400 · Sharp</span></div>
     </div>
 
     <div class="section-head reveal" style="margin-bottom:1.6rem">
@@ -308,22 +285,22 @@
       <p class="section-lead">Pick a variant before the match. Online, the host's choice applies to the whole room.</p>
     </div>
     <div class="variants">
-      <div class="panel variant reveal" style="--vc:var(--candle)">
+      <div class="panel variant reveal" style="--vc:#ffd34d">
         <span class="vtag">Default</span>
         <h4>Standard</h4>
         <p>Full chess plus the spell deck at its authored odds. The way the game is meant to be learned.</p>
       </div>
-      <div class="panel variant reveal d1" style="--vc:var(--r-common)">
+      <div class="panel variant reveal d1" style="--vc:#a3abb8">
         <span class="vtag">Purist</span>
         <h4>Classic Chess</h4>
         <p>The deck is switched off entirely. Just the engine, the clock, and the board.</p>
       </div>
-      <div class="panel variant reveal d2" style="--vc:var(--r-epic)">
+      <div class="panel variant reveal d2" style="--vc:#b06eed">
         <span class="vtag">Turned up</span>
         <h4>Arcane</h4>
         <p>The rarity curve is flattened, so Epics and Legendaries land several times more often.</p>
       </div>
-      <div class="panel variant reveal d3" style="--vc:var(--r-legendary)">
+      <div class="panel variant reveal d3" style="--vc:#f7ad3d">
         <span class="vtag">Upside down</span>
         <h4>Chaos</h4>
         <p>The rarity table is mirrored. Legendaries become the common draw and Commons become the prize.</p>
@@ -332,16 +309,14 @@
   </div>
 </section>
 
-<hr class="divider" />
-
-<!-- ===================== BEYOND THE MATCH ===================== -->
+<!-- ===================== EXTRAS ===================== -->
 <section class="section" id="extras">
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Beyond a single match</span>
       <h2 class="section-title">The parts that keep you<br>coming back</h2>
     </div>
-    <div class="grid cols-2">
+    <div class="grid cols-2" style="margin-bottom:clamp(2rem,4vw,3rem)">
       <div class="panel mode-card reveal">
         <span class="ico"><svg aria-hidden="true"><use href="#u-book"/></svg></span>
         <h3>The Collection</h3>
@@ -363,10 +338,29 @@
         <p>From your first win to collecting every card at a given rarity. One is hidden — you will find it by doing something you probably should not.</p>
       </div>
     </div>
+
+    <div class="panel panel--pad reveal">
+      <span class="eyebrow" style="justify-content:center">The trophy shelf</span>
+      <ul class="ach-row" aria-label="The 15 achievement icons">
+        <li><img src="assets/img/achievements/win_first_game.png" alt="Achievement: win your first game" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/win_first_timed.png" alt="Achievement: win your first timed game" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/win_vs_friend.png" alt="Achievement: win against a friend" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/lose_first_match.png" alt="Achievement: lose your first match" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/lose_to_ai.png" alt="Achievement: lose to the AI" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/lose_vs_friend.png" alt="Achievement: lose against a friend" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/smoke_board.png" alt="Achievement: cover the board in smoke" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/slime_board.png" alt="Achievement: cover the board in slime" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/all_common.png" alt="Achievement: collect every Common card" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/all_uncommon.png" alt="Achievement: collect every Uncommon card" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/all_rare.png" alt="Achievement: collect every Rare card" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/all_epic.png" alt="Achievement: collect every Epic card" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/all_legendary.png" alt="Achievement: collect every Legendary card" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/collect_all_cards.png" alt="Achievement: collect every card" loading="lazy" /></li>
+        <li><img src="assets/img/achievements/idle_5min_alone_in_lobby.png" alt="Hidden achievement: idle five minutes alone in a lobby" loading="lazy" /></li>
+      </ul>
+    </div>
   </div>
 </section>
-
-<hr class="divider" />
 
 <!-- ===================== SPECS ===================== -->
 <section class="section" id="specs">
@@ -379,7 +373,7 @@
     <div class="panel panel--pad reveal d1" style="margin-bottom:clamp(2rem,4vw,3rem)">
       <ul class="glance">
         <li><span class="tick"><svg aria-hidden="true"><use href="#u-check"/></svg></span> Complete chess engine — castling, en passant, promotion, every standard draw</li>
-        <li><span class="tick"><svg aria-hidden="true"><use href="#u-check"/></svg></span> <b><span data-deck-count>41</span> spell cards</b> across five rarities</li>
+        <li><span class="tick"><svg aria-hidden="true"><use href="#u-check"/></svg></span> <b>41 spell cards</b> across five rarities</li>
         <li><span class="tick"><svg aria-hidden="true"><use href="#u-check"/></svg></span> Solo play against a tunable 400–2400 AI on its own thread</li>
         <li><span class="tick"><svg aria-hidden="true"><use href="#u-check"/></svg></span> Local hot-seat and online Steam multiplayer with lobbies and invites</li>
         <li><span class="tick"><svg aria-hidden="true"><use href="#u-check"/></svg></span> Four rules variants — Standard, Classic Chess, Arcane and Chaos</li>
@@ -420,13 +414,10 @@
       </div>
     </div>
     <p class="note reveal">
-      <svg aria-hidden="true"><use href="#u-info"/></svg>
-      <span>Windows is the lead platform and the one the build is verified on daily. macOS and Linux exports are configured and are being tested ahead of launch — the requirements above are estimates until they are confirmed on real low-end hardware.</span>
+      Windows is the lead platform and the one the build is verified on daily. macOS and Linux exports are configured and are being tested ahead of launch — the requirements above are estimates until they are confirmed on real low-end hardware.
     </p>
   </div>
 </section>
-
-<hr class="divider" />
 
 <!-- ===================== FAQ ===================== -->
 <section class="section" id="faq">
@@ -466,7 +457,7 @@
       </details>
       <details class="qa reveal">
         <summary>What is the Collection? <span class="q-ico"><svg aria-hidden="true"><use href="#u-plus"/></svg></span></summary>
-        <div class="qa__body">A codex that tracks how much of the deck you have seen. Casting a spell for the first time adds it; everything else waits as a blank. If you go a long stretch without discovering anything new, the next reward is pulled from the cards you are still missing. Browse the full list on the <a href="cards.html">spellbook page</a>.</div>
+        <div class="qa__body">A codex that tracks how much of the deck you have seen. Casting a spell for the first time adds it; everything else waits as a blank. If you go a long stretch without discovering anything new, the next reward is pulled from the cards you are still missing.</div>
       </details>
     </div>
   </div>
@@ -476,15 +467,14 @@
 <section class="section" id="wishlist">
   <div class="container">
     <div class="cta-final reveal">
-      <span class="eyebrow" style="justify-content:center">Shuffle the deck into chess</span>
-      <h2>Ready to break<br>the rules?</h2>
+      <img class="cta-logo" src="assets/img/logo.png" alt="Rookspell — A Chess Roguelike" width="1920" height="623" />
       <p>Rookspell is in development. A wishlist tells Steam to let you know the moment it is out — nothing else.</p>
       <div class="wrap-cta">
-        <a class="btn btn--primary btn--lg" href="https://store.steampowered.com/app/4886540/Rookspell/" target="_blank" rel="noopener">
+        <a class="btn btn--primary btn--lg magnetic" href="https://store.steampowered.com/app/4886540/Rookspell/" target="_blank" rel="noopener">
           <svg aria-hidden="true"><use href="#u-steam"/></svg> Wishlist on Steam
         </a>
-        <a class="btn btn--ghost btn--lg" href="cards.html">
-          <svg aria-hidden="true"><use href="#u-book"/></svg> Read the spellbook
+        <a class="btn btn--ghost btn--lg" href="https://github.com/8bitblock/Rookspell" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#u-github"/></svg> Follow on GitHub
         </a>
       </div>
     </div>
@@ -498,43 +488,39 @@
   <div class="container">
     <div class="footer__grid">
       <div class="footer__brand">
-        <a class="brand" href="#top"><img src="assets/img/favicon.svg" alt="" width="30" height="30" /><span>ROOK<b>SPELL</b></span></a>
+        <a class="brand" href="#top"><img src="assets/img/favicon.svg" alt="" width="28" height="28" /><span>ROOK<b>SPELL</b></span></a>
         <p>Chess, but every capture is a spell. A complete chess engine with a deck of rule-breaking spells shuffled in.</p>
       </div>
       <div>
         <h2>Game</h2>
-        <a href="#chess">Real chess</a>
-        <a href="#turn">The turn</a>
-        <a href="#deck">The deck</a>
-        <a href="#play">Ways to play</a>
+        <a href="#loop">The loop</a>
+        <a href="#spellbook">The spellbook</a>
+        <a href="#modes">Ways to play</a>
+        <a href="#extras">Extras</a>
       </div>
       <div>
         <h2>More</h2>
-        <a href="cards.html">Spellbook</a>
-        <a href="press.html">Press kit</a>
         <a href="#specs">System requirements</a>
         <a href="#faq">FAQ</a>
+        <a href="cards.html">Full spellbook</a>
+        <a href="press.html">Press kit</a>
       </div>
       <div>
         <h2>Elsewhere</h2>
         <a href="https://store.steampowered.com/app/4886540/Rookspell/" target="_blank" rel="noopener">Steam page <svg aria-hidden="true" width="12" height="12" style="display:inline;vertical-align:-1px"><use href="#u-external"/></svg></a>
         <a href="https://github.com/8bitblock/Rookspell" target="_blank" rel="noopener">GitHub <svg aria-hidden="true" width="12" height="12" style="display:inline;vertical-align:-1px"><use href="#u-external"/></svg></a>
-        <a href="press.html">Press &amp; creators</a>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="terms.html">Terms of service</a>
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Rookspell. In development — features and specs may change.</span>
-      <span class="footer__legal">
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-      </span>
-      <span class="made">Made with <svg class="heart" aria-hidden="true" width="14" height="14"><use href="#u-heart"/></svg> for the love of the game</span>
+      <span>© <span id="year">2026</span> Rookspell · 8bitblock. In development — features and specs may change.</span>
+      <span class="made">Made with Godot 4</span>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/icons.js"></script>
 <script src="assets/js/cards-data.js"></script>
-<script src="assets/js/main.js"></script>
+<script src="assets/js/redesign.js"></script>
 </body>
 </html>
